@@ -1,0 +1,151 @@
+{
+  "heading": "G3_Understanding width and identifying wider and narrower",
+  "topics": [
+    {
+      "heading": "Understanding width and identifying wider and narrower",
+      "questions": [
+  {
+    "questionNo": "Q1",
+    "question": ["In Jack's new house, there are two <b>beds</b>.<br>Look at the beds and choose the <b>wider</b> one."],
+    "options": [
+      {"image": "./assests/images/option/19.png"},
+      {"image": "./assests/images/option/20.png"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": "Q2",
+    "question": ["In Jack's new house, he compares a <b>sofa</b> and a <b>bench</b>.<br>Look at the objects and choose the <b>wider</b> one."],
+    "options": [
+      {"image": "./assests/images/option/21.png"},
+      {"image": "./assests/images/option/22.png"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": ["In Jack's new house, there is a <b>bed</b> and a <b>table</b>.<br>Look at the objects and choose the <b>narrower</b> one."],
+    "options": [
+      {"image": "./assests/images/option/23.png"},
+      {"image": "./assests/images/option/24.png"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": ["In Jack's living room, there is a <b>sofa</b> and a <b>chair</b>.<br>Look at the objects and choose the <b>narrower</b> one."],
+    "options": [
+      {"image": "./assests/images/option/25.png"},
+      {"image": "./assests/images/option/26.png"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": ["In Jack's living room, there is a <b>mat</b> and a <b>carpet</b>.<br>Jack says the <b>mat is wider than the carpet</b>.<br>Is the statement <b>true or false</b>?"],
+    "options": [
+      {"text": "True"},
+      {"text": "False"}
+    ],
+    "image": "./assests/images/question/27.png",
+    "answer": 1
+  },
+  {
+    "questionNo": "Q6",
+    "question": ["In Jack's bedroom, there is a <b>wardrobe</b> and a <b>chair</b>.<br>Jack says the <b>wardrobe is wider than the chair</b>.<br>Is the statement <b>true or false</b>?"],
+    "options": [
+      {"text": "True"},
+      {"text": "False"}
+    ],
+    "image": "./assests/images/question/28.png",
+    "answer": 0
+  },
+  {
+    "questionNo": "Q7",
+    "question": ["In Jack's study room, there is a <b>table</b> and a <b>stool</b>.<br>Jack says the <b>table is wider than the stool</b>.<br>Is the statement <b>true or false</b>?"],
+    "options": [
+      {"text": "True"},
+      {"text": "False"}
+    ],
+    "image": "./assests/images/question/29.png",
+    "answer": 0
+  },
+  {
+    "questionNo": "Q8",
+    "question": ["In Jack's new house, there is a <b>bookshelf</b> and a <b>cupboard</b>.<br><img width='35%' src='./assests/images/question/30.png'><br>The bookshelf is ______ than the cupboard. (wider/narrower)"],
+    "input": [""],
+    "answer": ["narrower"]
+  },
+  {
+    "questionNo": "Q9",
+    "question": ["In Jack's study room, there is a <b>desk</b> and a <b>bench</b>.<br><img width='35%' src='./assests/images/question/31.png'><br>The desk is ______ than the bench. (wider/narrower)"],
+    "input": [""],
+    "answer": ["narrower"]
+  },
+  {
+    "questionNo": "Q10",
+    "question": ["Outside Jack's house, there is a <b>gate</b> and a <b>balcony</b>.<br><img width='35%' src='./assests/images/question/32.png'><br>The<b> gate is</b> ______ <b>than the balcony</b>. (wider/narrower)"],
+    "input": [""],
+    "answer": ["wider"]
+  },
+  {
+    "questionNo": "Q11",
+    "question": ["In Jack's new house, there is a <b>chair</b>, a <b>sofa</b>, and a <b>bed</b>.<br>Arrange the objects from <b>narrowest to widest</b>."],
+    "options": [
+      {"text": "Sofa → Chair → Bed"},
+      {"text": "Bed → Sofa → Chair"},
+      {"text": "Chair → Sofa → Bed"}
+    ],
+    "image": "./assests/images/question/33.png",
+    "answer": 2
+  },
+  {
+    "questionNo": "Q12",
+    "question": ["In Jack's study room, there is a <b>stool</b>, a <b>desk</b>, and a <b>cupboard</b>.<br>Arrange the objects from <b>widest to narrowest</b>."],
+    "options": [
+      {"text": "Cupboard → Desk → Stool"},
+      {"text": "Desk → Cupboard → Stool"},
+      {"text": "Stool → Desk → Cupboard"}
+    ],
+    "image": "./assests/images/question/34.png",
+    "answer": 0
+  },
+  {
+    "questionNo": "Q13",
+    "question": ["In Jack's house, there is a <b>mat</b>, a <b>bench</b>, and a <b>table</b>.<br>Arrange the objects from <b>narrowest to widest</b>."],
+    "options": [
+      {"text": "Bench → Mat → Table"},
+      {"text": "Mat → Bench → Table"},
+      {"text": "Table → Bench → Mat"}
+    ],
+    "image": "./assests/images/question/35.png",
+    "answer": 1
+  },
+  {
+    "questionNo": "Q14",
+    "question": ["In Jack's house, there is a <b>window</b> and a <b>gate</b>.<br><b>Mia</b> says the <b>window is wider than the gate</b>.<br><b>Leo</b> says the <b>gate is wider than the window</b>.<br>Who is correct?"],
+    "options": [
+      {"text": "Mia"},
+      {"text": "Leo"}
+    ],
+    "image": "./assests/images/question/36.png",
+    "answer": 1
+  },
+  {
+    "questionNo": "Q15",
+    "question": ["In Jack's study room, there is a <b>bookshelf</b> and a <b>desk</b>.<br><b>Mia</b> says the <b>bookshelf is wider than the desk</b>.<br><b>Leo</b> says the <b>desk is wider than the bookshelf</b>.<br>Who is correct?"],
+    "options": [
+      {"text": "Mia"},
+      {"text": "Leo"}
+    ],
+    "image": "./assests/images/question/37.png",
+    "answer": 0
+  }
+
+
+]
+
+
+    }
+  ]
+}
